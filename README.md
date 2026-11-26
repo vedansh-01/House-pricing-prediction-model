@@ -248,4 +248,4 @@ Key engineering decisions:
 ---
 
 ## Author
-Vedansh — [GitHub](https://github.com) | [LinkedIn](https://linkedin.com)
+Vedansh — [GitHub](https://github.com/vedansh-01) | [LinkedIn](https://www.linkedin.com/in/vedansh-khunteta/)
